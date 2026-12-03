@@ -1,0 +1,5 @@
+a = int(input("Enter dividend: "))
+b = int(input("Enter divisor: "))
+
+print("Floor Division (//):", a // b)
+print("Modulus (%):", a % b)
